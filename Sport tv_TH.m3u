@@ -1,5 +1,9 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS PREMIER LEAUGE.png" group-title="📺SPORT",Sky Sport PREMIER LEAGUE
+#EXTVLCOPT:http-User-Agent: Mozilla/5.0 (m3u-ip.tv 3.0.7) Android
+#EXTVLCOPT:http-referrer=https://www.cool-etv.net/
+http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/indonesia/spotv.png" group-title="📺SPORT",MY: SPOTV
 http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:99:EC:D3
