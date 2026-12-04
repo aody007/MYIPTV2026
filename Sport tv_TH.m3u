@@ -48,17 +48,16 @@ https://raw.githubusercontent.com/aody007/MYIPTV2026/refs/heads/main/TRUE%20SPOR
 #EXTINF:-1 tvg-logo="http://moo7hd.myddns.me:5100/LOGOTV/truesports/truesport7.png" group-title="📺SPORT",TRUE SPORT 7
 https://raw.githubusercontent.com/aody007/MYIPTV2026/refs/heads/main/TRUE%20SPORT%207.m3u8
 
-
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="📺SPORT",TV: MOTO GP
+http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=2161924&extension=ts
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12423.png?4611" group-title="📺SPORT",IT: SKY SPORT MOTOGP
 http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1562624&extension=ts
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14578.png?27036" group-title="📺SPORT",FL: V SPORT MOTOR 
-http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1562510&extension=t
+http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1562510&extension=ts
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12553.jpg?17970" group-title="📺SPORT",FR: AUTOMOTO LA CHAINE
 http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1562830&extension=ts
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="📺SPORT",PRIME: MOTORTREND FAST TV
 http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1536605&extension=ts
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="📺SPORT",TV: MOTO GP
-http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=2161924&extension=ts
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="📺SPORT",US: MOTORHEADS
 http://pro.creedo.cfd:80/play/live.php?mac=A0:BB:3E:8F:FE:FE&stream=1834994&extension=ts
 
